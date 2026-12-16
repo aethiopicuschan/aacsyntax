@@ -60,7 +60,7 @@ All positions count bits from the first bit of the slice passed in, most signifi
 
 ## Scope
 
-|                  |                                                                                                                               |
+| Category         | Details                                                                                                                       |
 | ---------------- | ----------------------------------------------------------------------------------------------------------------------------- |
 | Stream           | AAC-LC with 1024 samples per frame, all sampling frequencies, any channel configuration including 5.1 and dual mono (two SCE) |
 | Elements         | SCE, CPE, CCE, LFE, DSE, PCE, FIL, END                                                                                        |
